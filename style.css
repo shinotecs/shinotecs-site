@@ -1671,3 +1671,5 @@ p, li, .value, .recruit-meta-item strong { text-wrap: pretty; }
 .eq-name, .eq-note { text-wrap: balance; word-break: auto-phrase; }
 .eq-name, .eq-note { word-break: normal; }
 .detail-grid > .detail-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+a.role-status { text-decoration: none; transition: opacity .2s; }
+a.role-status:hover { opacity: .75; }

@@ -129,6 +129,7 @@ collections:
               - { label: 職種名（改行可）, name: name, widget: text }
               - { label: 仕事内容の説明, name: desc, widget: text }
               - { label: 状態（例：募集中／現在は募集していません）, name: status, widget: string }
+              - { label: 募集中の押したときの飛び先（空欄ならリンクなし）, name: url, widget: string, required: false }
           - { label: 見出し（働く条件）, name: meta_title, widget: string }
           - label: 働く条件（給与・休日・勤務時間など）
             name: meta

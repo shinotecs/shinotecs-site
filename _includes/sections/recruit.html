@@ -49,7 +49,7 @@
             <span class="role-item-num">Role {% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
             <strong>{{ r.name | escape | newline_to_br }}</strong>
             <p>{{ r.desc | escape }}</p>
-            <span class="role-status">{{ r.status | escape }}</span>
+            {% if r.url %}<a class="role-status" href="{{ r.url | escape }}" target="_blank" rel="noopener">{{ r.status | escape }} →</a>{% else %}<span class="role-status">{{ r.status | escape }}</span>{% endif %}
           </div>
           {% endfor %}
         </div>
