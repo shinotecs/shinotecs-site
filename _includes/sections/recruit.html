@@ -26,6 +26,7 @@
         </div>
       </div>
 
+      {% if d.points %}
       <div class="recruit-block reveal">
         <h3 class="recruit-h3">{{ d.points_title | escape }}</h3>
         <div class="recruit-points">
@@ -38,6 +39,7 @@
           {% endfor %}
         </div>
       </div>
+      {% endif %}
 
       <div class="recruit-block reveal">
         <h3 class="recruit-h3">{{ d.roles_title | escape }}</h3>
@@ -54,6 +56,7 @@
       </div>
 
       <div class="recruit-block reveal">
+        {% if d.meta %}
         <h3 class="recruit-h3">{{ d.meta_title | escape }}</h3>
         <div class="recruit-meta">
           {% for m in d.meta %}
@@ -63,6 +66,7 @@
           </div>
           {% endfor %}
         </div>
+        {% endif %}
         <p class="recruit-note">{{ d.meta_note | escape }}</p>
       </div>
     </div>
